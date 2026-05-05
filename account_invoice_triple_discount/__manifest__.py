@@ -13,5 +13,5 @@
     "excludes": ["account_invoice_fixed_discount"],
     "post_init_hook": "post_init_hook",
     "data": ["report/invoice.xml", "views/account_move.xml"],
-    "installable": True,
+    "installable": False,
 }
